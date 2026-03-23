@@ -1,0 +1,387 @@
+fever,headache,nausea,vomiting,fatigue,joint_pain,skin_rash,cough,weight_loss,yellow_eyes,prognosis
+1,0,1,1,1,1,1,0,0,0,hepatitis b
+1,0,0,0,1,1,0,1,0,1,hepatitis b
+1,0,0,1,1,1,0,1,1,0,hepatitis b
+0,0,0,1,1,1,0,1,0,0,hepatitis b
+0,0,1,1,1,1,1,1,0,0,hepatitis b
+0,0,0,1,0,0,1,1,0,0,hepatitis b
+0,0,0,1,1,1,1,0,0,1,hepatitis b
+0,0,0,1,1,0,0,0,0,1,hepatitis b
+1,0,0,1,1,1,0,1,0,0,hepatitis b
+0,1,0,0,1,1,0,0,0,1,hepatitis b
+0,0,0,1,1,0,1,1,0,0,hepatitis b
+0,0,1,0,1,1,0,1,0,0,hepatitis b
+1,0,0,1,1,1,0,0,0,0,hepatitis b
+0,0,0,1,1,0,0,1,0,0,hepatitis b
+0,0,1,1,0,1,1,1,0,0,hepatitis b
+0,1,0,1,1,1,1,1,0,0,hepatitis b
+0,0,0,1,1,1,1,1,0,0,hepatitis b
+0,0,0,1,0,1,0,1,0,0,hepatitis b
+1,0,0,1,1,1,1,0,1,0,hepatitis b
+0,0,0,1,1,0,0,0,0,0,hepatitis b
+0,0,0,1,1,1,0,0,0,1,hepatitis b
+0,0,1,1,1,1,0,1,0,0,hepatitis b
+0,0,1,0,1,1,0,1,0,1,hepatitis b
+0,0,1,1,1,1,0,0,0,0,hepatitis b
+0,1,0,1,1,1,0,1,0,0,hepatitis b
+0,0,1,1,0,0,0,0,0,1,hepatitis b
+1,1,1,1,1,1,0,1,0,0,hepatitis b
+1,0,0,0,1,1,1,1,0,0,hepatitis b
+0,0,0,1,1,1,0,1,0,1,hepatitis b
+0,0,1,1,1,1,0,1,1,1,hepatitis b
+0,1,0,1,1,0,1,1,0,0,hepatitis b
+1,1,0,1,1,1,0,1,0,1,hepatitis b
+0,1,0,1,1,1,0,1,0,1,hepatitis b
+0,0,0,0,1,1,0,1,0,0,hepatitis b
+0,0,1,1,0,1,1,1,1,0,hepatitis b
+0,0,0,0,0,1,0,1,0,0,hepatitis b
+0,1,0,1,1,1,0,1,1,1,hepatitis b
+0,0,0,0,0,1,0,1,0,1,hepatitis b
+0,0,1,0,1,1,0,0,1,0,hepatitis b
+1,0,1,1,1,1,0,0,0,0,hepatitis b
+1,0,0,0,0,1,0,0,0,0,hepatitis b
+0,0,0,1,1,1,0,0,0,0,hepatitis b
+0,0,0,0,1,1,1,1,0,1,hepatitis b
+1,1,0,1,1,0,0,1,0,0,hepatitis b
+0,1,1,1,0,1,0,1,1,0,hepatitis b
+0,0,0,1,1,1,0,1,1,0,hepatitis b
+1,0,1,1,1,1,1,0,0,0,typhoid
+0,0,1,1,1,0,0,1,0,1,typhoid
+0,1,0,1,1,0,0,1,0,0,typhoid
+0,0,1,1,1,0,0,1,0,0,typhoid
+0,0,0,1,1,0,0,1,0,1,typhoid
+0,1,1,1,1,0,1,1,1,0,typhoid
+1,0,1,1,1,0,0,1,0,1,typhoid
+0,0,1,1,1,0,0,1,1,1,typhoid
+1,0,1,0,1,0,0,1,1,0,typhoid
+0,0,1,1,0,0,1,1,1,0,typhoid
+0,0,1,0,1,0,0,0,1,1,typhoid
+1,0,0,1,0,0,0,0,0,1,typhoid
+0,0,0,1,1,1,0,1,1,0,typhoid
+0,0,0,1,1,0,0,0,1,1,typhoid
+0,0,1,1,1,0,0,0,1,1,typhoid
+0,0,1,1,1,1,0,1,0,0,typhoid
+0,0,1,0,1,0,0,1,1,0,typhoid
+1,0,1,1,1,0,0,1,1,0,typhoid
+0,1,0,1,0,0,0,1,0,1,typhoid
+0,0,1,1,1,0,0,1,1,0,typhoid
+0,1,1,1,1,0,0,1,1,0,typhoid
+0,1,0,1,1,0,0,1,0,1,typhoid
+0,0,0,0,1,0,0,1,1,0,typhoid
+0,0,1,1,0,0,0,0,1,1,typhoid
+0,0,1,0,1,0,1,1,0,0,typhoid
+0,0,1,1,0,0,0,1,1,0,typhoid
+0,0,0,1,1,0,0,1,1,0,typhoid
+0,0,1,1,0,0,1,1,0,0,typhoid
+1,1,1,1,1,1,0,1,1,0,typhoid
+0,1,1,1,0,0,0,0,1,1,typhoid
+0,1,0,0,1,0,0,1,1,0,typhoid
+0,0,1,0,0,0,1,1,1,1,typhoid
+0,0,1,1,1,1,0,1,1,0,typhoid
+0,0,1,1,0,1,0,1,1,0,typhoid
+0,0,1,1,1,0,1,1,1,0,typhoid
+0,1,0,1,1,0,0,1,1,0,typhoid
+0,0,0,0,1,0,0,1,1,1,typhoid
+0,0,1,1,1,0,1,1,1,1,typhoid
+0,0,1,0,1,0,0,0,1,0,typhoid
+0,0,1,0,1,1,0,0,1,0,typhoid
+1,1,1,0,0,0,0,1,1,1,typhoid
+0,1,0,1,1,0,0,1,1,1,typhoid
+0,0,1,1,1,0,0,0,1,0,typhoid
+0,1,1,1,0,1,0,1,1,0,typhoid
+0,0,0,1,0,1,1,1,1,0,typhoid
+0,0,1,0,1,0,0,1,1,1,typhoid
+1,0,0,1,1,0,1,1,1,0,typhoid
+0,0,1,0,1,0,0,1,0,0,typhoid
+1,0,0,0,0,0,1,1,1,1,tuberculosis
+1,1,0,1,1,0,1,1,1,0,tuberculosis
+1,0,1,0,1,0,0,1,1,0,tuberculosis
+0,1,0,0,1,0,0,1,1,0,tuberculosis
+1,0,0,0,0,1,1,0,0,1,tuberculosis
+1,1,1,0,0,0,1,1,0,1,tuberculosis
+1,1,0,1,0,0,0,0,1,0,tuberculosis
+0,0,0,0,0,0,0,0,1,0,tuberculosis
+1,1,0,1,0,1,1,1,1,0,tuberculosis
+1,1,1,0,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,1,0,1,1,1,tuberculosis
+1,1,0,0,0,1,1,1,0,0,tuberculosis
+1,0,1,1,0,0,1,1,0,0,tuberculosis
+0,0,0,0,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,0,0,0,1,0,tuberculosis
+1,0,0,0,0,0,1,1,1,0,tuberculosis
+1,1,1,0,0,0,0,1,1,0,tuberculosis
+0,1,1,1,0,0,1,1,1,0,tuberculosis
+1,1,0,1,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,0,0,1,1,0,tuberculosis
+1,1,0,0,0,0,1,0,0,0,tuberculosis
+0,1,0,1,1,0,0,1,1,0,tuberculosis
+1,1,1,0,0,0,1,0,1,0,tuberculosis
+1,1,0,0,1,0,1,1,1,0,tuberculosis
+1,1,0,0,1,1,1,1,1,0,tuberculosis
+0,1,1,0,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,0,1,1,1,1,tuberculosis
+1,0,0,0,0,0,1,0,1,0,tuberculosis
+1,1,1,0,1,0,1,1,1,0,tuberculosis
+1,1,0,0,0,0,1,1,0,0,tuberculosis
+1,0,0,1,1,0,1,1,1,1,tuberculosis
+0,1,0,1,0,0,1,1,1,0,tuberculosis
+1,0,0,0,0,0,1,0,1,1,tuberculosis
+1,1,0,0,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,1,1,1,1,0,tuberculosis
+1,1,0,0,0,1,1,0,1,1,tuberculosis
+0,1,0,0,0,0,1,1,1,1,tuberculosis
+1,0,0,1,0,0,1,1,1,0,tuberculosis
+1,1,0,0,0,1,1,1,1,1,tuberculosis
+1,0,1,0,0,1,1,1,0,0,tuberculosis
+0,0,0,0,0,0,1,0,0,1,tuberculosis
+0,1,0,0,1,0,1,1,1,0,tuberculosis
+1,0,0,0,0,1,1,1,1,0,tuberculosis
+0,1,1,0,0,0,1,1,0,0,tuberculosis
+1,1,0,0,0,0,1,0,1,0,tuberculosis
+0,1,0,0,0,0,0,1,1,1,tuberculosis
+0,1,0,0,0,1,1,1,1,0,tuberculosis
+1,1,0,0,0,1,0,0,0,0,tuberculosis
+0,1,0,0,0,0,1,1,1,0,tuberculosis
+0,1,0,0,0,0,0,1,1,0,tuberculosis
+1,0,0,0,0,1,1,0,1,0,tuberculosis
+1,1,0,1,0,1,0,1,1,0,tuberculosis
+0,1,0,1,0,0,0,1,1,0,tuberculosis
+1,1,1,0,1,1,1,1,1,1,tuberculosis
+0,0,0,0,0,0,0,1,1,1,tuberculosis
+0,0,0,0,0,0,1,1,0,1,tuberculosis
+0,1,0,1,1,0,1,1,1,0,tuberculosis
+0,1,0,0,0,1,0,0,0,1,malaria
+1,1,0,0,0,1,0,1,1,1,malaria
+0,1,1,0,0,0,0,1,0,1,malaria
+0,1,1,0,0,1,0,1,0,1,malaria
+1,1,0,0,0,1,0,0,1,1,malaria
+0,0,0,0,1,1,1,1,0,1,malaria
+0,1,0,0,1,1,0,1,0,1,malaria
+0,1,0,0,0,1,1,0,1,1,malaria
+0,1,0,0,0,1,0,1,0,1,malaria
+1,1,0,1,0,1,0,1,0,0,malaria
+1,1,0,0,0,1,1,0,0,1,malaria
+1,0,1,0,0,0,0,1,1,1,malaria
+0,1,1,0,1,1,1,1,0,1,malaria
+0,1,0,0,0,1,0,1,1,1,malaria
+0,1,0,0,1,0,0,1,0,1,malaria
+0,1,0,1,0,1,0,1,0,0,malaria
+1,1,0,0,0,0,0,1,0,1,malaria
+1,0,0,0,1,1,1,0,0,1,malaria
+0,1,0,0,1,0,0,1,1,1,malaria
+0,0,0,0,0,1,0,1,0,0,malaria
+0,1,0,0,0,1,1,1,0,1,malaria
+0,1,0,0,0,1,1,1,0,0,malaria
+0,1,0,1,0,0,0,1,0,1,malaria
+0,1,0,0,1,1,0,1,1,1,malaria
+0,0,0,0,0,0,0,1,0,1,malaria
+0,1,0,0,0,1,0,1,1,0,malaria
+0,0,0,0,1,0,0,1,0,1,malaria
+0,1,1,1,0,1,0,1,0,1,malaria
+0,1,0,0,0,1,1,0,0,1,malaria
+1,1,1,0,0,0,0,1,0,1,malaria
+0,0,1,0,0,1,0,1,0,0,malaria
+0,0,0,0,0,1,0,1,1,1,malaria
+0,1,0,0,1,1,0,1,1,0,malaria
+0,1,0,1,0,1,0,0,0,1,malaria
+0,0,1,0,0,1,1,0,0,0,malaria
+0,0,0,0,0,1,1,1,1,1,malaria
+0,1,0,0,0,1,0,0,1,1,malaria
+0,1,0,0,0,0,0,1,0,1,malaria
+1,1,0,0,1,1,0,1,1,1,malaria
+0,1,0,1,0,1,0,1,1,1,gastroenteritis
+0,1,0,1,0,0,0,1,1,0,gastroenteritis
+0,1,0,1,0,1,0,0,1,0,gastroenteritis
+0,1,0,1,0,1,0,1,0,1,gastroenteritis
+0,0,0,1,1,1,0,1,1,0,gastroenteritis
+0,1,0,1,0,1,1,1,1,0,gastroenteritis
+0,0,0,1,0,1,0,1,1,0,gastroenteritis
+0,0,0,1,0,0,0,1,1,0,gastroenteritis
+0,1,0,1,1,1,0,1,1,1,gastroenteritis
+0,1,0,1,0,0,0,0,1,1,gastroenteritis
+0,1,0,1,0,1,1,1,0,0,gastroenteritis
+0,1,1,1,0,1,1,1,1,0,gastroenteritis
+0,1,0,0,0,1,0,1,1,0,gastroenteritis
+0,1,0,1,0,1,0,1,1,0,gastroenteritis
+0,1,0,1,0,1,0,1,0,0,gastroenteritis
+0,1,0,1,1,0,0,1,1,0,gastroenteritis
+1,1,0,0,0,1,0,1,1,0,gastroenteritis
+1,0,1,0,0,0,0,1,1,0,gastroenteritis
+0,1,1,1,1,0,0,1,1,1,gastroenteritis
+1,1,0,1,1,0,0,1,1,0,gastroenteritis
+1,1,0,1,0,1,1,0,1,1,gastroenteritis
+1,1,0,1,0,1,0,1,0,0,gastroenteritis
+0,1,1,1,1,1,0,1,0,0,gastroenteritis
+0,1,1,0,0,1,0,1,1,0,gastroenteritis
+0,0,0,1,0,1,0,0,0,1,gastroenteritis
+0,1,1,1,0,0,0,1,1,1,gastroenteritis
+0,0,0,1,0,0,0,0,1,0,gastroenteritis
+0,1,0,1,0,0,0,0,0,0,gastroenteritis
+1,0,1,1,0,1,0,0,1,0,gastroenteritis
+0,1,0,1,0,1,1,0,1,0,gastroenteritis
+0,0,1,0,0,0,0,1,0,0,gastroenteritis
+0,0,0,0,0,1,0,0,1,1,gastroenteritis
+1,1,0,1,0,0,0,1,1,0,gastroenteritis
+0,1,1,1,0,1,1,1,0,0,gastroenteritis
+0,0,0,1,0,1,0,0,0,0,gastroenteritis
+1,1,1,1,0,1,0,1,1,0,gastroenteritis
+0,1,1,1,0,1,0,0,1,1,gastroenteritis
+0,1,0,1,1,0,0,1,1,1,gastroenteritis
+0,1,0,1,1,1,0,1,1,0,gastroenteritis
+0,1,0,1,0,1,0,0,1,1,gastroenteritis
+1,1,0,1,0,1,1,1,1,0,gastroenteritis
+0,0,0,1,0,1,0,1,0,0,gastroenteritis
+1,1,0,0,0,0,0,1,0,0,gastroenteritis
+0,1,0,1,0,0,1,1,1,1,gastroenteritis
+0,0,0,1,0,0,0,1,1,0,dengue
+0,1,1,1,0,0,1,1,1,0,dengue
+0,1,0,1,0,1,0,1,0,0,dengue
+0,0,1,1,0,0,1,1,1,0,dengue
+0,0,1,1,0,0,1,0,1,0,dengue
+0,0,1,1,0,0,0,1,0,0,dengue
+0,0,0,1,0,0,1,0,0,0,dengue
+0,1,0,1,0,0,1,1,1,0,dengue
+0,0,0,1,1,0,1,1,0,0,dengue
+0,0,1,0,0,0,0,1,0,0,dengue
+0,1,0,1,0,0,1,1,0,0,dengue
+0,0,0,1,0,0,1,1,1,1,dengue
+0,0,0,0,1,0,1,1,0,0,dengue
+0,1,0,1,0,0,1,1,0,1,dengue
+1,1,0,1,0,0,1,1,0,0,dengue
+0,0,0,0,0,0,1,0,0,0,dengue
+0,0,0,1,0,1,1,1,0,1,dengue
+1,0,1,1,0,0,1,1,0,0,dengue
+0,0,1,1,1,0,1,1,1,0,dengue
+0,1,0,1,0,1,1,1,1,0,dengue
+0,0,0,1,0,0,1,1,0,0,dengue
+0,0,1,1,1,0,1,1,0,0,dengue
+0,0,0,1,0,0,1,0,1,0,dengue
+0,0,0,0,0,0,1,1,0,1,dengue
+0,0,1,1,0,0,1,1,0,0,dengue
+0,1,1,1,0,1,1,1,0,1,dengue
+0,0,0,1,0,1,1,1,0,0,dengue
+1,0,1,1,0,0,1,1,0,1,dengue
+0,0,0,1,0,1,0,1,1,0,dengue
+0,0,0,0,0,1,1,1,0,0,dengue
+0,0,0,0,1,1,1,1,0,0,dengue
+1,0,0,0,0,0,1,0,1,0,dengue
+0,0,0,1,0,0,0,1,0,1,dengue
+1,0,0,1,1,0,1,1,1,0,dengue
+0,0,0,1,0,0,0,0,0,1,dengue
+0,0,0,1,1,1,0,0,0,0,dengue
+0,0,1,0,1,0,0,0,0,0,dengue
+0,0,1,1,1,0,1,1,0,1,dengue
+0,1,0,0,0,1,0,0,0,0,pneumonia
+1,1,1,0,0,1,1,1,1,0,pneumonia
+1,1,0,1,0,1,0,0,0,0,pneumonia
+1,1,1,1,0,1,0,0,0,1,pneumonia
+1,0,0,0,0,1,0,0,0,0,pneumonia
+1,1,0,1,0,1,1,0,0,0,pneumonia
+1,1,0,0,0,1,0,0,1,1,pneumonia
+1,1,0,0,0,0,0,0,0,0,pneumonia
+1,1,1,0,0,1,1,0,0,0,pneumonia
+0,1,1,0,0,1,0,0,0,1,pneumonia
+1,1,0,0,0,1,0,0,0,0,pneumonia
+1,1,0,0,1,1,0,0,0,0,pneumonia
+1,0,1,0,1,1,0,1,0,0,pneumonia
+1,1,1,0,0,0,0,1,0,0,pneumonia
+0,1,0,1,0,0,0,0,0,0,pneumonia
+1,0,1,0,0,1,1,0,0,0,pneumonia
+1,1,0,0,0,1,0,0,0,1,pneumonia
+0,1,0,0,0,0,1,0,1,1,pneumonia
+0,0,0,0,0,1,0,0,0,0,pneumonia
+1,1,0,1,0,0,0,0,0,0,pneumonia
+1,1,0,0,0,0,1,0,0,0,pneumonia
+1,1,1,0,0,1,1,1,0,0,pneumonia
+1,0,0,0,0,1,0,0,0,1,pneumonia
+1,1,0,0,0,1,0,1,0,0,pneumonia
+1,1,0,0,0,1,1,0,0,0,pneumonia
+1,1,0,0,1,1,0,1,0,1,pneumonia
+1,1,1,0,0,1,0,0,1,0,pneumonia
+0,0,0,1,0,1,0,0,0,0,pneumonia
+1,1,0,0,0,1,1,0,1,0,pneumonia
+1,0,0,0,0,0,0,0,0,0,pneumonia
+1,1,0,1,0,1,0,1,0,1,pneumonia
+1,1,1,0,0,0,0,0,0,1,pneumonia
+1,1,1,1,0,1,0,0,0,0,pneumonia
+0,1,0,1,0,1,0,0,0,1,pneumonia
+1,0,0,1,0,1,1,0,1,0,pneumonia
+0,1,0,0,0,1,1,0,0,0,pneumonia
+0,1,0,0,0,1,1,0,0,1,pneumonia
+1,0,0,0,0,1,0,1,0,0,pneumonia
+1,1,0,0,0,1,0,0,1,0,pneumonia
+0,1,0,0,0,0,0,0,0,0,pneumonia
+1,0,1,0,0,0,0,0,0,1,diabetes
+1,0,0,1,0,0,0,0,0,1,diabetes
+1,0,0,1,0,0,0,0,1,1,diabetes
+1,0,1,0,1,0,0,0,0,1,diabetes
+1,0,0,0,0,1,1,0,0,1,diabetes
+1,0,1,0,0,1,0,0,0,1,diabetes
+1,0,1,1,0,0,0,0,0,1,diabetes
+1,1,1,0,0,0,0,0,1,1,diabetes
+1,1,1,0,0,1,1,0,0,1,diabetes
+1,0,0,1,0,0,1,0,0,1,diabetes
+0,0,1,0,1,1,1,0,0,1,diabetes
+1,0,1,0,0,0,0,0,1,1,diabetes
+1,1,0,0,0,1,1,1,0,0,diabetes
+1,0,1,0,0,0,1,0,1,1,diabetes
+0,0,0,1,0,1,1,0,1,1,diabetes
+0,0,1,0,0,0,0,1,1,1,diabetes
+0,0,1,0,0,0,1,1,0,0,diabetes
+1,1,1,1,1,0,0,1,0,1,diabetes
+1,0,1,0,1,0,1,0,0,1,diabetes
+1,0,1,0,0,0,1,1,0,1,diabetes
+1,0,1,0,1,1,0,0,0,1,diabetes
+1,0,0,1,0,0,0,0,0,0,diabetes
+1,1,0,0,1,0,0,0,0,1,diabetes
+1,0,0,0,0,0,0,0,0,1,diabetes
+1,0,0,0,1,0,0,0,0,1,diabetes
+0,0,0,1,0,0,1,1,0,0,diabetes
+1,0,1,0,0,0,0,0,0,0,diabetes
+1,1,1,0,0,0,0,0,0,1,diabetes
+0,0,0,0,0,1,0,0,1,1,allergy
+0,0,0,0,0,1,0,1,0,1,allergy
+0,0,0,0,0,1,0,0,0,1,allergy
+1,0,0,0,0,1,0,1,0,1,allergy
+0,0,1,1,0,1,0,1,0,0,allergy
+1,0,0,0,0,0,0,1,0,1,allergy
+0,0,0,0,0,1,1,1,1,1,allergy
+0,0,0,1,0,1,1,1,0,1,allergy
+0,0,1,0,0,1,0,0,0,0,allergy
+0,1,1,0,0,1,0,1,0,1,allergy
+0,0,1,0,1,1,0,1,0,1,allergy
+1,0,1,0,0,0,0,1,0,0,allergy
+0,0,1,0,0,1,0,1,0,0,allergy
+0,1,0,0,0,1,0,1,0,0,allergy
+0,1,1,0,0,1,1,0,0,1,allergy
+0,0,1,0,0,1,0,1,0,1,allergy
+1,0,1,0,1,1,1,1,0,1,allergy
+0,0,0,1,1,1,0,0,0,1,allergy
+0,1,0,0,0,1,0,1,1,1,allergy
+0,1,1,0,1,1,0,1,0,1,allergy
+0,0,0,0,0,0,1,0,0,1,allergy
+0,1,1,0,1,0,0,1,0,1,allergy
+1,1,0,0,0,1,0,0,0,0,allergy
+0,0,0,1,1,0,1,0,0,1,jaundice
+0,1,0,0,1,0,0,0,0,0,jaundice
+0,0,0,0,1,0,1,1,0,0,jaundice
+0,0,0,1,1,0,0,0,0,0,jaundice
+0,0,0,1,1,0,0,0,0,1,jaundice
+1,0,0,1,1,0,0,0,0,0,jaundice
+0,0,0,1,0,0,1,0,0,0,jaundice
+0,0,0,1,1,0,1,0,0,0,jaundice
+1,0,0,0,1,0,1,0,0,0,jaundice
+1,0,1,1,1,1,0,0,0,0,jaundice
+0,0,0,0,1,1,1,0,0,1,jaundice
+0,0,0,1,1,0,1,1,0,0,jaundice
+0,0,0,1,1,1,1,0,0,0,jaundice
+0,0,0,1,1,0,1,0,1,0,jaundice
+1,0,0,1,1,0,1,0,0,0,jaundice
+0,0,1,0,1,0,0,1,0,0,jaundice
+0,0,0,0,0,1,1,1,0,0,jaundice
+0,0,0,0,1,0,1,0,0,0,jaundice
+0,1,0,1,0,0,1,1,0,1,jaundice
+1,1,1,1,1,0,0,1,0,0,jaundice
+0,0,1,1,0,0,1,0,1,0,jaundice
+1,0,0,0,1,1,1,0,0,0,jaundice
+0,0,0,1,1,0,0,0,1,0,jaundice
