@@ -118,7 +118,7 @@ The model targets the following 15 diseases (filtered from an original list of 3
 ### Prerequisites
 
 ```bash
-Pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ### Running the Notebooks
@@ -151,11 +151,9 @@ The project uses 4 raw datasets placed in `data/raw/`:
 
 ## 👤 Author
 
-**Pichsereyvathanak KHY**  
-GitHub: [@PichSereyVathanak](https://github.com/PichSereyVathanak)
-**Phalla CHUM** 
-GitHub: [@kronos-optimize](https://github.com/kronos-optimize)
-**Sokchetra SOEUN** 
-GitHub: [@Sokchetra](https://github.com/Sokchetra)
-**Seaklang PHON**
-GitHub: [@Seaklang](https://github.com/Seaklang)
+| Name | GitHub |
+|------|--------|
+| Pichsereyvathanak KHY | [@PichSereyVathanak](https://github.com/PichSereyVathanak) |
+| Phalla CHUM | [@kronos-optimize](https://github.com/kronos-optimize) |
+| Sokchetra SOEUN | [@Sokchetra](https://github.com/Sokchetra) |
+| Seaklang PHON | [@Seaklang](https://github.com/Seaklang) |
