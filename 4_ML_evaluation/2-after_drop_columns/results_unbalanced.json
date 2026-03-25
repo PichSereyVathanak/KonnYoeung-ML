@@ -1,0 +1,44 @@
+{
+    "Logistic Regression": {
+        "accuracy": 0.8,
+        "precision": 0.8384,
+        "recall": 0.8,
+        "f1": 0.8095
+    },
+    "Random Forest": {
+        "accuracy": 0.7647,
+        "precision": 0.7687,
+        "recall": 0.7647,
+        "f1": 0.7648
+    },
+    "Decision Tree": {
+        "accuracy": 0.7216,
+        "precision": 0.7203,
+        "recall": 0.7216,
+        "f1": 0.7196
+    },
+    "Naive Bayes": {
+        "accuracy": 0.6588,
+        "precision": 0.8403,
+        "recall": 0.6588,
+        "f1": 0.6772
+    },
+    "SVM": {
+        "accuracy": 0.7882,
+        "precision": 0.8204,
+        "recall": 0.7882,
+        "f1": 0.7958
+    },
+    "XGBoost": {
+        "accuracy": 0.7647,
+        "precision": 0.7652,
+        "recall": 0.7647,
+        "f1": 0.7624
+    },
+    "CatBoost": {
+        "accuracy": 0.7804,
+        "precision": 0.7863,
+        "recall": 0.7804,
+        "f1": 0.7814
+    }
+}
