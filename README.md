@@ -118,7 +118,7 @@ The model targets the following 15 diseases (filtered from an original list of 3
 ### Prerequisites
 
 ```bash
-Pip install -r requirement.txt
+Pip install -r requirements.txt
 ```
 
 ### Running the Notebooks
